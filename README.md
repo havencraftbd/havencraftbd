@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://havencraft.pro"><img src="https://img.shields.io/badge/HavenCraft-havencraft.pro-FF6B00?style=flat-square&logo=minecraft&logoColor=white" alt="HavenCraft" /></a>
+  <a href="https://hvnbd.net"><img src="https://img.shields.io/badge/HavenCraft-havencraft.pro-FF6B00?style=flat-square&logo=minecraft&logoColor=white" alt="HavenCraft" /></a>
   <a href="https://www.youtube.com/@hvn-bd"><img src="https://img.shields.io/badge/YouTube-%40hvn--bd-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://dc.havencraft.pro"><img src="https://img.shields.io/badge/Discord-dc.havencraft.pro-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
