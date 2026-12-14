@@ -67,8 +67,8 @@ Real plugins running in production on HavenCraft:
 
 Interested in working together on a Minecraft server or web project?
 
-- 🌐 Website: https://havencraft.pro
-- 🎮 Discord: https://dc.havencraft.pro
+- 🌐 Website: https://hvnbd.net
+- 🎮 Discord: https://dc.hvnbd.net
 - ▶️ YouTube: https://www.youtube.com/@hvn-bd
 - 💼 Open for: custom plugin development, server setup, web projects
 
