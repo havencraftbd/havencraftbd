@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:1a0d00,100:FF6B00&text=Haven Team&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=Hokage%20of%20HavenCraft%20Village%20%7C%20Minecraft%20Development%20%7C%20Server%20Systems&descAlignY=68&descSize=14" width="100%" alt="JU3L ninja banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:1a0d00,100:FF6B00&text=JU3L&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=Hokage%20of%20HavenCraft%20Village%20%7C%20Minecraft%20Development%20%7C%20Server%20Systems&descAlignY=68&descSize=14" width="100%" alt="JU3L ninja banner" />
 </p>
 
 <p align="center">
