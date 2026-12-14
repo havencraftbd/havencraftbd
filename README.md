@@ -26,7 +26,6 @@
 | **Village** | HavenCraft — the village I built and protect |
 | **Rank** | Hokage (Founder) |
 | **Specialty** | Plugin Jutsu — Java + Paper API |
-| **Day job** | Port operations (tally) by day, shinobi builder by night |
 | **Mission record** | 5 S-Rank plugins live in production |
 
 ## ⚔️ Tools I Fight With
